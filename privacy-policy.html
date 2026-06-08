@@ -1,86 +1,279 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy - Auto Post</title>
+
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 850px;
-      margin: 40px auto;
-      padding: 0 20px;
-      line-height: 1.7;
-      color: #222;
+    * {
+      box-sizing: border-box;
     }
-    h1, h2 {
-      color: #0b5ed7;
+
+    body {
+      margin: 0;
+      font-family: Inter, Arial, sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(0, 132, 255, 0.35), transparent 35%),
+        radial-gradient(circle at bottom right, rgba(0, 255, 200, 0.18), transparent 35%),
+        #07111f;
+      color: #eaf2ff;
+      line-height: 1.7;
+    }
+
+    .page {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 48px 20px;
+    }
+
+    .card {
+      background: rgba(10, 22, 39, 0.86);
+      border: 1px solid rgba(122, 185, 255, 0.2);
+      border-radius: 28px;
+      padding: 42px;
+      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(14px);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #0084ff, #00e0ff);
+      color: #00101f;
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 20px 0 10px;
+      font-size: 48px;
+      line-height: 1.05;
+      letter-spacing: -1px;
+    }
+
+    .subtitle {
+      color: #a9bed8;
+      font-size: 18px;
+      max-width: 720px;
+      margin-bottom: 28px;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 24px 0 34px;
+    }
+
+    .meta span {
+      padding: 10px 14px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.07);
+      color: #d9e8ff;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    section {
+      margin-top: 34px;
+      padding-top: 28px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    h2 {
+      font-size: 24px;
+      margin: 0 0 14px;
+      color: #ffffff;
+    }
+
+    p {
+      color: #c8d7ec;
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 12px 0 0;
+      padding-left: 22px;
+      color: #c8d7ec;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: #5fd7ff;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .highlight {
+      padding: 18px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, rgba(0, 132, 255, 0.16), rgba(0, 224, 255, 0.08));
+      border: 1px solid rgba(95, 215, 255, 0.2);
+      color: #eaf7ff;
+    }
+
+    .footer {
+      margin-top: 38px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      color: #8fa5c0;
+      font-size: 14px;
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        padding: 24px 14px;
+      }
+
+      .card {
+        padding: 26px;
+        border-radius: 22px;
+      }
+
+      h1 {
+        font-size: 36px;
+      }
+
+      .subtitle {
+        font-size: 16px;
+      }
     }
   </style>
 </head>
+
 <body>
-  <h1>Privacy Policy</h1>
-  <p><strong>Effective Date:</strong> June 8, 2026</p>
+  <main class="page">
+    <div class="card">
+      <span class="badge">Auto Post</span>
 
-  <p>
-    Auto Post is an application that helps users schedule, manage, and publish content
-    to connected social media accounts such as Facebook and TikTok.
-  </p>
+      <h1>Privacy Policy</h1>
 
-  <h2>1. Information We Collect</h2>
-  <p>We may collect the following information when you use our application:</p>
-  <ul>
-    <li>Basic account information from connected platforms</li>
-    <li>Access tokens required to publish or schedule posts</li>
-    <li>Post content, captions, media metadata, and scheduling information</li>
-    <li>Technical information necessary for app operation and security</li>
-  </ul>
+      <p class="subtitle">
+        This Privacy Policy explains how Auto Post collects, uses, stores, and protects user information when connecting supported social media platforms including Facebook, TikTok, and other supported services.
+      </p>
 
-  <h2>2. How We Use Information</h2>
-  <p>We use collected information only to:</p>
-  <ul>
-    <li>Connect your social media accounts</li>
-    <li>Schedule and publish posts on your behalf</li>
-    <li>Manage posting history and app functionality</li>
-    <li>Improve reliability, security, and user experience</li>
-  </ul>
+      <div class="meta">
+        <span><strong>Effective Date:</strong> June 8, 2026</span>
+        <span><strong>App:</strong> Auto Post</span>
+        <span><strong>Contact:</strong> tanony799@gmail.com</span>
+      </div>
 
-  <h2>3. Data Sharing</h2>
-  <p>
-    We do not sell, rent, or trade your personal information. We only share data with
-    platform APIs such as Facebook or TikTok when necessary to provide the app’s core
-    posting and scheduling features.
-  </p>
+      <section>
+        <h2>1. Introduction</h2>
+        <p>
+          Auto Post is an application that helps users schedule, manage, and publish content across supported social media platforms, including but not limited to Facebook and TikTok.
+        </p>
+        <p class="highlight">
+          Auto Post only uses requested permissions to provide posting, scheduling, account connection, and content management features. We do not sell or rent user data.
+        </p>
+      </section>
 
-  <h2>4. Data Storage and Security</h2>
-  <p>
-    We take reasonable measures to protect your data. Access tokens and user data are
-    used only for authorized app functions.
-  </p>
+      <section>
+        <h2>2. Information We Collect</h2>
+        <p>When you use Auto Post, we may collect information necessary to operate the application, including:</p>
+        <ul>
+          <li>Basic account information from connected social media platforms.</li>
+          <li>Access tokens or authorization data required to connect accounts and publish content.</li>
+          <li>Post content, captions, media metadata, publishing status, and scheduling information.</li>
+          <li>Technical information needed for security, troubleshooting, and app functionality.</li>
+        </ul>
+      </section>
 
-  <h2>5. User Control and Data Deletion</h2>
-  <p>
-    Users may request deletion of their data at any time by contacting us at the email
-    address below. After receiving a deletion request, we will remove related user data
-    within a reasonable period.
-  </p>
+      <section>
+        <h2>3. How We Use Information</h2>
+        <p>We use collected information only for legitimate app functionality, including:</p>
+        <ul>
+          <li>Connecting and managing user social media accounts.</li>
+          <li>Scheduling and publishing posts on behalf of the user.</li>
+          <li>Displaying posting history, publishing status, and account connection status.</li>
+          <li>Improving app stability, reliability, security, and user experience.</li>
+        </ul>
+      </section>
 
-  <h2>6. Third-Party Services</h2>
-  <p>
-    Our application may interact with third-party platforms including Facebook and TikTok.
-    Your use of those platforms is also subject to their own privacy policies and terms.
-  </p>
+      <section>
+        <h2>4. Platform Permissions</h2>
+        <p>
+          Auto Post may request permissions from third-party platforms such as Facebook, TikTok, and other supported services. These permissions are used only to perform actions requested by the user, such as uploading, scheduling, or publishing content.
+        </p>
+      </section>
 
-  <h2>7. Changes to This Policy</h2>
-  <p>
-    We may update this Privacy Policy from time to time. Updates will be posted on this page.
-  </p>
+      <section>
+        <h2>5. Data Sharing</h2>
+        <p>
+          We do not sell, rent, trade, or disclose user personal information to third parties for marketing purposes.
+        </p>
+        <p>
+          Data may be transmitted to third-party platform APIs only when necessary to provide the core features of the application, such as publishing or scheduling content.
+        </p>
+      </section>
 
-  <h2>8. Contact Us</h2>
-  <p>
-    If you have questions about this Privacy Policy, contact us at:
-    <br />
-    <strong>Email:</strong> tanony799@gmail.com
-  </p>
+      <section>
+        <h2>6. Data Storage and Security</h2>
+        <p>
+          We take reasonable technical and organizational measures to protect user information. Access tokens and related authorization data are used only for authorized app functions.
+        </p>
+        <p>
+          However, no method of electronic storage or transmission over the internet is completely secure, and we cannot guarantee absolute security.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. User Control and Data Deletion</h2>
+        <p>
+          Users may disconnect their social media accounts or request deletion of stored data at any time.
+        </p>
+        <p>
+          To request data deletion, please contact us at <a href="mailto:tanony799@gmail.com">tanony799@gmail.com</a>. After receiving a valid deletion request, we will remove related user data within a reasonable period.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Third-Party Services</h2>
+        <p>
+          Our application may interact with third-party platforms and APIs including Facebook, TikTok, and other supported social media services. Your use of those platforms is also subject to their own privacy policies, terms, and developer rules.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. Children’s Privacy</h2>
+        <p>
+          Auto Post is not intended for children under the age required by applicable laws and platform policies. We do not knowingly collect personal information from children.
+        </p>
+      </section>
+
+      <section>
+        <h2>10. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. Any updates will be posted on this page with a revised effective date.
+        </p>
+      </section>
+
+      <section>
+        <h2>11. Contact Us</h2>
+        <p>
+          If you have any questions about this Privacy Policy or how your data is handled, please contact us:
+        </p>
+        <p>
+          <strong>Email:</strong> <a href="mailto:nvhworks@gmail.com">nvhworks@gmail.com</a>
+        </p>
+      </section>
+
+      <div class="footer">
+        © 2026 Auto Post. All rights reserved.
+      </div>
+    </div>
+  </main>
 </body>
 </html>
+```
